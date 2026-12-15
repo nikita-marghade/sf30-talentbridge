@@ -1,15 +1,48 @@
-# Day 1/30 – Salesforce 30-Day Challenge
+## Day 1 - Meet Your Client
+Date: 12 December 2026
 
-Today, I started my Salesforce learning journey with TalentBridge!
+### Tasks Completed :
+- Logged in to Salesforce Developer Edition.
+- Explored Salesforce Sales App and Object Manager.
+- Checked Company Information and Organization Edition.
+- Set Time Zone to India Standard Time.
+- Created two Client Accounts: Nimbus Software and Orbit Fintech.
 
-**What I completed:**
+### What I Learned :
+- Salesforce Navigation.
+- Company Information and Organization Edition.
+- Object Manager and Account Object.
+- Creating Client Accounts.
+- Setting Salesforce Time Zone.
 
-- Created a Salesforce Developer account.
-- Explored the Salesforce Sales App.
-- Learned about Accounts and Company Information.
-- Created two sample accounts: Nimbus Software and Orbit Fintech.
-- Created my GitHub repository and added my learning notes.
+### Project Status :
 
-Excited to learn more about Salesforce!
+Day 1 practical tasks completed.
 
-#PermiesIntelliSF30 #Salesforce #Day1 #LearningJourney
+-----------------------------------------------------------------
+
+## Day 2 - Job Openings
+
+Date: 13 December 2026
+
+### Tasks Completed :
+- Created Job Opening Custom Object.
+- Created Client, Status, and Min Experience fields.
+- Configured Lookup Relationship and Picklist values.
+- Created three Job Opening records.
+- Created Open Jobs List View with filters.
+- Verified related Job Openings under Nimbus Software Account.
+
+### What I Learned :
+- Custom Object and Custom Field Creation.
+- Lookup Relationships.
+- Picklist and Number Fields.
+- List Views and Filters.
+- Related Lists in Salesforce.
+
+### Project Status :
+
+Day 2 practical tasks completed.
+
+
+
