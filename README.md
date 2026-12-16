@@ -43,6 +43,7 @@ Date: 13 December 2026
 ### Project Status :
 
 Day 2 practical tasks completed.
+
 ------------------------------------------------------------------
 
 ## Day 3 - Candidates and Applications
