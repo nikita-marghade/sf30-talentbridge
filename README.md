@@ -70,5 +70,34 @@ Date: 16 December 2026
 
 Day 3 practical tasks completed.
 
+----------------------------------------
 
+## Day 4 - Rules That Protect the Data
+
+Date: 17 December 2026
+
+### Tasks Completed :
+- Created Candidate Validation Rule (Experience_Not_Negative).
+- Prevented negative experience entries.
+- Created Application Validation Rule (Job_Must_Be_Open).
+- Prevented new applications for closed jobs.
+- Created Meets Experience Checkbox Formula Field.
+- Tested all three tasks successfully.
+- Completed Bonus Challenge.
+
+### What I Learned :
+- Validation Rules and Error Messages.
+- Error Condition Formula.
+- ISNEW() and ISPICKVAL() Functions.
+- Cross-Object Formula Fields.
+- Checkbox Formula Return Type.
+- Accessing related object fields using relationship names.
+
+### Problem Faced :
+- Faced an issue while creating the Meets Experience Formula Field.
+- Fixed the formula issue and verified the results.
+
+### Project Status :
+
+Day 4 practical tasks completed.
 
