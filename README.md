@@ -101,3 +101,40 @@ Date: 17 December 2026
 
 Day 4 practical tasks completed.
 
+--------------------------------------------------------------
+## Day 5 - Recruiters and Hiring Managers
+
+Date: 18 December 2026
+
+### Tasks Completed :
+- Created Hiring Manager User with Standard User Profile.
+- Configured Field-Level Security for the Application Stage field.
+- Created TB Hiring Manager Permission Set.
+- Assigned Read Access to Job Opening, Candidate and Application objects.
+- Assigned TB Hiring Manager Permission Set to the Hiring Manager User.
+- Tested Hiring Manager access and verified that the Stage field was Read-Only.
+- Created TB Recruiter Permission Set.
+- Assigned Read, Create and Edit permissions to all three objects.
+- Granted Read Access and Edit Access to the Application Stage field.
+- Assigned TB Recruiter Permission Set and tested Stage editing.
+- Removed TB Recruiter Permission Set after testing.
+- Completed Bonus Challenge (Login Access Policies).
+
+### What I Learned :
+- Field-Level Security (FLS).
+- Visible and Read-Only Field Permissions.
+- Permission Sets and Object Permissions.
+- Assigning Permission Sets to Users.
+- Read, Create and Edit Access.
+- Testing permissions using Login as User.
+- Login Access Policies.
+- Difference between Profiles and Permission Sets.
+
+### Problem Faced :
+- Could not find the Login option next to the Hiring Manager User.
+- Enabled the Administrators Can Log in as Any User setting in Login Access Policies.
+- Successfully accessed the org as the Hiring Manager and tested the permissions.
+
+### Project Status :
+
+Day 5 practical tasks completed.
