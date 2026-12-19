@@ -140,6 +140,7 @@ Date: 18 December 2026
 Day 5 practical tasks completed.
 
 --------------------------------------------------------
+
 ## Day 6 - Interview Reminders with Flow
 
 Date: 19 December 2026
@@ -160,8 +161,12 @@ Date: 19 December 2026
 - Formula Resources and TODAY() Function.
 - Task Assignment and Automation.
 - Flow Activation, Testing and Debugging.
-  
+
+### Problem Faced :
+- Initially, I faced some difficulty while selecting field values in the Create Records element.
+- I fixed the issue by configuring the correct values step by step.
+- Successfully created and tested the Interview Reminder Task.
+
 ### Project Status :
 
 Day 6 practical tasks completed successfully.
-
