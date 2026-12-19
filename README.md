@@ -138,3 +138,35 @@ Date: 18 December 2026
 ### Project Status :
 
 Day 5 practical tasks completed.
+
+--------------------------------------------------------
+## Day 6 - Interview Reminders with Flow
+
+Date: 19 December 2026
+
+### Tasks Completed :
+- Created a Record-Triggered Flow on the Application object.
+- Configured the Flow to trigger when Stage changes to Interview.
+- Automated Interview Reminder Task creation using Create Records.
+- Set Task Subject, High Priority and Recruiter Assignment.
+- Used Formula Resource `TODAY() + 2` for Due Date.
+- Activated and tested the Flow successfully.
+- Verified that a High-Priority Task was created with a Due Date of 21 December 2026.
+- Completed Bonus Challenge using Flow Debug.
+
+### What I Learned :
+- Record-Triggered Flow and Start Conditions.
+- Create Records Element.
+- Formula Resources and TODAY() Function.
+- Task Assignment and Automation.
+- Flow Activation, Testing and Debugging.
+
+### Problem Faced :
+- Could not directly access Job Opening OwnerId using Resource Picker.
+- Used a Formula Resource with `$Record.Job_Opening__r.OwnerId` to assign the Task to the Recruiter.
+- Used the Formula Resource to assign the Task to the Recruiter.
+- Successfully configured and tested the Flow.
+  
+### Project Status :
+
+Day 6 practical tasks completed successfully.
