@@ -160,12 +160,6 @@ Date: 19 December 2026
 - Formula Resources and TODAY() Function.
 - Task Assignment and Automation.
 - Flow Activation, Testing and Debugging.
-
-### Problem Faced :
-- Could not directly access Job Opening OwnerId using Resource Picker.
-- Used a Formula Resource with `$Record.Job_Opening__r.OwnerId` to assign the Task to the Recruiter.
-- Used the Formula Resource to assign the Task to the Recruiter.
-- Successfully configured and tested the Flow.
   
 ### Project Status :
 
