@@ -205,3 +205,36 @@ Rahul and Anita records were saved successfully, while Kiran's record failed due
 
 Day 7 practical tasks completed successfully.
 
+-----------------------------------------------
+## Day 8 - Duplicate Candidates
+
+Date: 20 December 2026
+
+### Tasks Completed :
+- Created a duplicate Candidate record (Priya S) using the same email in capital letters.
+- Created an Apex class CandidateDuplicates.
+- Used List, Set and Map collections.
+- Created byEmail() method to group candidates by email.
+- Used trim() and toLowerCase() to normalize email addresses.
+- Created duplicateEmails() method to identify duplicate email addresses.
+- Executed the Apex code using Execute Anonymous.
+- Verified the duplicate email in Debug Logs.
+- Deleted the temporary duplicate Candidate record.
+
+### What I Learned :
+- List, Set and Map in Apex.
+- Map Key-Value pair structure.
+- Email normalization using trim() and toLowerCase().
+- Grouping records using Map.
+- Identifying duplicate values using Set.
+- Reusable Apex methods.
+
+### Bonus Challenge :
+- toLowerCase(): converts email addresses into lowercase for case-insensitive comparison.
+- trim(): removes extra spaces from the beginning and end.
+- Set stores only unique values and automatically avoids duplicates.
+
+### Project Status :
+
+Day 8 practical tasks completed successfully.
+
