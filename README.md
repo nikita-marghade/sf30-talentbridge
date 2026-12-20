@@ -170,3 +170,38 @@ Date: 19 December 2026
 ### Project Status :
 
 Day 6 practical tasks completed successfully.
+
+--------------------------------------
+## Day 7 - Import Day: Your First Apex
+
+Date: 20 December 2026
+
+### Tasks Completed :
+- Enabled Developer Console.
+- Executed Apex code using Execute Anonymous Window.
+- Inserted Candidate records using Apex Lists and DML.
+- Tested Validation Rules using invalid data.
+- Implemented Partial Save using `Database.insert(people, false)`.
+- Used Database.SaveResult to handle errors.
+- Retrieved Job Opening and Candidate records using SOQL.
+- Created Application records automatically using Apex.
+- Added Kiran Kumar manually with 1 year of experience.
+- Verified Application records and Applicant Count.
+
+### What I Learned :
+- Apex: Salesforce programming language used to execute business logic.
+- DML: Used to insert, update, delete and manage Salesforce records.
+- Partial Save: Allows valid records to be saved even if some records fail during a DML operation.
+- SOQL: Used to retrieve records from Salesforce objects.
+- Database.SaveResult: Used to check successful and failed records.
+- Debug Logs: Used to check code execution and errors.
+
+### Example of Partial Save :
+`Database.insert(people, false);`
+
+Rahul and Anita records were saved successfully, while Kiran's record failed due to negative experience.
+
+### Project Status :
+
+Day 7 practical tasks completed successfully.
+
