@@ -238,3 +238,31 @@ Date: 20 December 2026
 
 Day 8 practical tasks completed successfully.
 
+-----------------------------------------------
+## Day 9 - Questions the Client Asks
+
+Date: 21 December 2026
+
+### Tasks Completed:
+- Used SOQL WHERE clause to find Open Jobs with no applicants.
+- Retrieved Candidate, Job Opening and Client details using Child-to-Parent relationship queries.
+- Used Parent-to-Child Subquery to retrieve related Applications.
+- Used Aggregate Query with COUNT() and GROUP BY to count Applications by Stage.
+- Completed the Bonus Challenge using Bind Variables in Apex.
+- Successfully retrieved Candidates with 2 or more years of experience.
+
+### Key Learnings:
+- SOQL Filters
+- Child-to-Parent Relationships (`__r`)
+- Parent-to-Child Subqueries
+- Aggregate Functions (`COUNT()`, `GROUP BY`)
+- Bind Variables and SOQL Injection Prevention
+
+### Problem Faced:
+Faced a few SOQL query errors, but fixed them by checking the object API name and child relationship name.
+
+### Bonus Challenge:
+Successfully Completed.
+
+**Next: Day 10**
+
