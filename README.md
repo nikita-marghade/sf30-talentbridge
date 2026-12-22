@@ -264,5 +264,66 @@ Faced a few SOQL query errors, but fixed them by checking the object API name an
 ### Bonus Challenge:
 Successfully Completed.
 
-**Next: Day 10**
+### Project Status :
+
+Day 9 practical tasks completed successfully.
+
+------------------------------------------
+## Day 10 – The Client Sends the Sheet Again
+
+Date: 22 December 2026
+
+### Tasks Completed:
+
+- Enabled External ID on the Candidate Email field.
+- Used Apex `Database.upsert()` to update existing candidates and insert new candidates.
+- Updated 2 Applied Applications to Screening for QA Engineer using SOQL, For Loop and DML Update.
+- Deleted Meena Iyer using Apex `delete`.
+- Restored Meena Iyer using Apex `undelete` and `ALL ROWS`.
+- Completed the Bonus Challenge by testing Duplicate External ID error with duplicate candidate emails.
+- Deleted Priya S again after completing the Bonus Challenge.
+
+### Apex Concepts Learned:
+
+- Insert:Creates new records in Salesforce.
+- Update: Modifies existing records.
+- Upsert: Updates an existing record or inserts a new record based on a matching field.
+- Delete: Deletes records from Salesforce.
+- Undelete: Restores deleted records from the Recycle Bin.
+- External ID:Helps identify and match records using an external field value.
+
+### Problems Faced:
+
+- Initially, I faced some difficulty writing and understanding the Apex DML code.
+- In the Bonus Challenge, Upsert was successful instead of showing a Duplicate External ID error because the two candidates had different email addresses.
+
+### How I Solved Them:
+
+- Practiced and executed Apex code step by step.
+- Checked both candidate records and identified the email mismatch.
+- Updated Priya S's email to match Priya Sharma's email.
+- Executed Upsert again and successfully received the Duplicate External ID error.
+
+### Key Learnings:
+
+- Understood the difference between Insert, Update and Upsert.
+- Learned how to use External ID for matching records.
+- Practiced updating multiple records using SOQL, For Loop and DML.
+- Learned how to delete and restore records using Apex.
+- Understood why duplicate External ID errors occur.
+
+### Result:
+
+Successfully completed Day 10 of the PermiesIntelli Salesforce 30-Day Challenge.
+
+### Project Status :
+Day 9 practical tasks completed successfully.
+
+
+
+
+
+
+
+
 
