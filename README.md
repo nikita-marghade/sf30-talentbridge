@@ -293,8 +293,6 @@ Date: 22 December 2026
 - External ID:Helps identify and match records using an external field value.
 
 ### Problems Faced:
-
-- Initially, I faced some difficulty writing and understanding the Apex DML code.
 - In the Bonus Challenge, Upsert was successful instead of showing a Duplicate External ID error because the two candidates had different email addresses.
 
 ### How I Solved Them:
