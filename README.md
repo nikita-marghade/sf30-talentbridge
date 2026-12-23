@@ -315,8 +315,50 @@ Date: 22 December 2026
 Successfully completed Day 10 of the PermiesIntelli Salesforce 30-Day Challenge.
 
 ### Project Status :
-Day 9 practical tasks completed successfully.
+Day 10 practical tasks completed successfully
 
+------------------------------------------------------------
+
+## Day 11 – Hitting the Limits
+
+Date: 23 December 2026
+
+### Tasks Completed:
+
+- Created 150 Candidate records using Apex.
+- Created 150 Application records using bulk DML.
+- Tested SOQL query inside a For Loop.
+- Reproduced the `Too many SOQL queries: 101` Governor Limit error.
+- Fixed the issue using a Relationship Query.
+- Checked SOQL usage using `Limits.getQueries()` and `Limits.getLimitQueries()`.
+- Completed the Bonus Challenge using Set and Map.
+
+### Apex Concepts Learned:
+
+- Governor Limits: Restrictions that control resource usage in Salesforce.
+- Bulkification: Processing multiple records efficiently.
+- SOQL: Used to retrieve records from Salesforce.
+- Relationship Query: Retrieves related records and their fields.
+- Set: Stores unique values.
+- Map: Stores records as key-value pairs.
+- Limits.getQueries(): Returns the number of SOQL queries used.
+- Limits.getLimitQueries(): Returns the maximum allowed SOQL queries.
+
+### Key Learnings:
+
+- Understood Salesforce Governor Limits.
+- Learned why SOQL should not be written inside loops.
+- Understood the importance of Bulkification.
+- Practiced Relationship Queries.
+- Learned how to use Set and Map in Apex.
+- Understood how to check SOQL query limits.
+
+### Result:
+
+Successfully completed Day 11 of the PermiesIntelli Salesforce 30-Day Challenge.
+
+### Project Status:
+Day 11 practical tasks and Bonus Challenge completed successfully. 
 
 
 
