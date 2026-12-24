@@ -363,6 +363,47 @@ Successfully completed Day 11 of the PermiesIntelli Salesforce 30-Day Challenge.
 ### Project Status:
 Day 11 practical tasks and Bonus Challenge completed successfully. 
 
+-------------------------------------
+## Day 12 – Your First Trigger
+
+## What I Built
+Created an Apex Trigger and Handler Class to automate Application management.
+
+### Key Implementations
+- Created ApplicationTriggerHandler Apex Class.
+- Created blockDuplicates() method to prevent duplicate Applications for the same Candidate and Job Opening.
+- Used addError() to display an error message when a duplicate Application is found.
+- Created closeFilledJobs() method to automatically close a Job Opening when an Application Stage changes to Hired.
+- Created ApplicationTrigger on Application__c.
+
+### Trigger Events
+- Before Insert:* Checks and blocks duplicate Applications.
+- After Update: Automatically closes the related Job Opening when the Stage changes to Hired.
+
+### Concepts Learned
+- Apex Trigger
+- Trigger.new
+- Trigger.oldMap
+- Set and List
+- addError()
+- Handler Class
+- Bulk-safe Apex
+- Separation of Business Logic
+
+### Testing Results
+- Duplicate Application for Arjun on QA Engineer – Successfully blocked.
+- Priya's Salesforce Developer Application updated to Hired.
+- Related Job Opening Status automatically changed to Closed.
+
+### Bonus Learning
+1. Handler Class separates business logic from the trigger, making code reusable and maintainable.
+2. oldMap helps compare old and new values to detect when an Application becomes Hired.
+
+**Key Learning:** One Trigger per Object, Logic in Handler Class, and Bulk-safe Code.
+
+### Project Status :
+Day 12 practical tasks completed successfully.
+
 
 
 
