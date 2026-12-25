@@ -404,6 +404,70 @@ Created an Apex Trigger and Handler Class to automate Application management.
 ### Project Status :
 Day 12 practical tasks completed successfully.
 
+-------------------------------------------------------
+# Day 13 – Prove It Works: Test Classes
+
+Date: 25 December 2026
+
+## Objective
+To create an Apex Test Class and verify the functionality of the Application Trigger.
+
+## Steps Completed
+
+1. Opened Developer Console and created an Apex Test Class named `ApplicationTriggerTest`.
+2. Used @IsTest annotation to identify the test class.
+3. Used @TestSetup to create reusable test data.
+4. Created test records for Account, Job Opening, Candidate and Application.
+5. Created the first test method to check duplicate Application prevention.
+6. Created the second test method to check whether the Job Opening closes when Application Stage changes to Hired.
+7. Created the third test method to test bulk processing with 200 Applications.
+8. Used Test.startTest() and Test.stopTest() to execute the test operations.
+9. Used Assert methods to verify the expected results.
+10. Saved and executed the test class.
+11. Verified that all three test methods passed successfully.
+
+## Problems Faced and Solutions
+
+1. SOQL Syntax Error:
+   
+- Initially, an extra comma was present after the field name in the SELECT query.
+- Salesforce displayed a syntax error.
+- Removed the extra comma and saved the class successfully.
+
+2. DML Error:
+   
+- Faced an error related to inaccessible fields while updating the Application record.
+- Resolved it by creating a separate Application record instance with only the required fields: Id and Stage.
+- The test method executed successfully after this change.
+
+## Bonus Challenge
+
+- Changed the Application Stage from Hired to Offered.
+- Executed the test class.
+- Observed that hiringClosesTheJob() failed.
+- Understood that the trigger handler closes the Job Opening only when the Application Stage changes to Hired.
+- Restored the original Stage value to Hired.
+
+## Key Learnings
+
+- Apex Test Classes
+- @IsTest and @TestSetup
+- Test data creation
+- Duplicate record testing
+- Trigger functionality testing
+- Bulk testing with 200 records
+- Assert methods
+- Test execution and Code Coverage
+
+## Final Result
+
+- All three test methods passed successfully after restoring the original code.
+- Achieved 96% Code Coverage.
+ 
+### Project Status :
+Day 13 practical tasks completed successfully.
+
+
 
 
 
