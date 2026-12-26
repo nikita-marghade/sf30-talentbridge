@@ -499,16 +499,19 @@ To identify and fix governor limit issues in Apex Trigger code and verify bulk p
 
 ## Problems Faced and Solutions
 
-1. **Too Many SOQL Queries Error**
-   - Reproduced the error by executing the non-bulkified code.
-   - Identified that SOQL query and DML update were placed inside the loop.
-   - Restored the bulkified code using a Set, List and a single DML update outside the loop.
+### 1. Too Many SOQL Queries Error
 
-2. **Inaccessible Fields Error**
-   - Faced an error while updating multiple Application records in the test method.
-   - Used separate Application record instances containing only the required fields: Id and Stage.
-   - Executed the test class successfully.
+- Reproduced the error by executing the non-bulkified code.
+- Encountered `System.LimitException: Too many SOQL queries: 101`.
+- Identified that SOQL query and DML update statements were placed inside the loop.
+- Restored the bulkified code using a Set, List, and a single DML update outside the loop.
 
+### 2. Inaccessible Fields Error
+
+- Faced an error while updating multiple Application records in the test method.
+- Resolved it by creating separate Application record instances containing only the required fields: `Id` and `Stage__c`.
+- Executed the test class successfully after this change.
+  
 ## Key Learnings
 
 - Salesforce Governor Limits
