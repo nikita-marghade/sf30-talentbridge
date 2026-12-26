@@ -467,6 +467,71 @@ To create an Apex Test Class and verify the functionality of the Application Tri
 ### Project Status :
 Day 13 practical tasks completed successfully.
 
+--------------------------------------
+# Day 14 – Break-Fix Lab: The Bulk Hire
+
+**Date:** 26 December 2026
+
+## Objective
+To identify and fix governor limit issues in Apex Trigger code and verify bulk processing with 150 Applications.
+
+## Steps Completed
+
+1. Opened Developer Console and accessed the `ApplicationTriggerHandler` Apex Class.
+2. Replaced the original bulkified `closeFilledJobs()` method with non-bulkified code provided in the challenge.
+3. Saved the modified Apex Class.
+4. Opened Execute Anonymous Window.
+5. Queried Applications where Candidate Name starts with `Load Test`.
+6. Changed the Stage of all queried Applications to Hired.
+7. Executed the bulk update operation.
+8. Reproduced the error: `Too many SOQL queries: 101`.
+9. Identified the two problems in the code:
+   - SOQL query inside the loop.
+   - DML update statement inside the loop.
+10. Restored the original bulkified `closeFilledJobs()` method.
+11. Saved the updated Apex Class successfully.
+12. Added a new test method named `hiring150AtOnceClosesTheJob()` in `ApplicationTriggerTest`.
+13. Created 150 Candidate records and 150 related Application records.
+14. Updated all 150 Applications to Hired in a single DML operation.
+15. Verified that the related Job Opening Status changed to Closed.
+16. Saved and executed the test class.
+17. Verified that all test methods passed successfully.
+
+## Problems Faced and Solutions
+
+1. **Too Many SOQL Queries Error**
+   - Reproduced the error by executing the non-bulkified code.
+   - Identified that SOQL query and DML update were placed inside the loop.
+   - Restored the bulkified code using a Set, List and a single DML update outside the loop.
+
+2. **Inaccessible Fields Error**
+   - Faced an error while updating multiple Application records in the test method.
+   - Used separate Application record instances containing only the required fields: Id and Stage.
+   - Executed the test class successfully.
+
+## Key Learnings
+
+- Salesforce Governor Limits
+- SOQL queries inside loops
+- DML statements inside loops
+- Bulkification in Apex
+- Using Set to store unique record IDs
+- Using List for bulk DML operations
+- Testing with 150 records
+- Bulk Trigger execution
+- Apex Test Classes and Assertions
+
+## Final Result
+
+- Successfully reproduced the SOQL governor limit error.
+- Identified and fixed the non-bulkified code.
+- Restored the bulkified trigger handler.
+- Successfully tested 150 Applications in one transaction.
+- All test methods passed successfully.
+
+### Project Status:
+Day 14 practical tasks completed successfully.
+
 
 
 
