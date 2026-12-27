@@ -536,7 +536,76 @@ To identify and fix governor limit issues in Apex Trigger code and verify bulk p
 Day 14 practical tasks completed successfully.
 
 ---------------------------------------------------------
+# Day 15 – Each Client Sees Only Its Own Jobs
 
+**Date:** 27 December 2026
+
+## Objective
+To implement Apex Managed Sharing so that each Hiring Manager can access only the Job Openings belonging to their assigned Client Account.
+
+## Steps Completed
+
+1. Opened Setup → Sharing Settings.
+2. Changed Job Opening Organization-Wide Default (OWD) to Private.
+3. Verified that Application access is Controlled by Parent.
+4. Opened Salesforce Classic Setup to access Apex Sharing Reasons.
+5. Created an Apex Sharing Reason:
+   - Label: Hiring Manager
+   - Name: Hiring_Manager
+6. Created a Hiring Manager Lookup Relationship field on Account, related to User.
+7. Assigned the Day 5 Hiring Manager user to the Nimbus Software Account.
+8. Kept the Hiring Manager field blank for Orbit Fintech.
+9. Created the `JobSharing` Apex class.
+10. Used a Set to collect Client Account IDs.
+11. Retrieved Hiring Manager details from Account records.
+12. Created Job Opening sharing records with Read access.
+13. Used the Hiring Manager Apex Sharing Reason.
+14. Executed the Apex sharing method for all Job Opening records.
+15. Queried and verified the sharing records.
+16. Logged in as the Hiring Manager user to test record visibility.
+17. Verified that Nimbus Software jobs were visible.
+18. Verified that the Orbit Fintech Bulk Test Job was not visible.
+
+## Problems Faced and Solutions
+
+### 1. Apex Sharing Reasons Not Visible
+
+- Could not find Apex Sharing Reasons in Lightning Object Manager.
+- Switched to Salesforce Classic Setup.
+- Opened Job Opening Object settings.
+- Created the Apex Sharing Reason successfully.
+
+### 2. Bulk Test Job Visibility Confusion
+
+- Initially checked Job Opening records while logged in as the Admin user.
+- Understood that record visibility needed to be tested using the Hiring Manager login.
+- Logged in as the Hiring Manager user.
+- Verified that Bulk Test Job from Orbit Fintech was not visible.
+
+## Key Learnings
+
+- Organization-Wide Defaults (OWD)
+- Private Sharing Model
+- Apex Managed Sharing
+- Apex Sharing Reasons
+- Lookup Relationship to User
+- Job Opening Share Object
+- Read Access
+- Record-Level Security
+- Set and Map in Apex
+- Testing Record Visibility with Different Users
+
+## Final Result
+
+- Successfully changed Job Opening OWD to Private.
+- Created Apex Managed Sharing using the JobSharing class.
+- Shared Nimbus Software Job Openings with its assigned Hiring Manager.
+- Kept Orbit Fintech Hiring Manager field blank.
+- Verified that Bulk Test Job was not visible to the Hiring Manager.
+- Successfully completed all main Day 15 practical tasks.
+
+### Project Status:
+Day 15 main practical tasks completed successfully.
 
 
 
