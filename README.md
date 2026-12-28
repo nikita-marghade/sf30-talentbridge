@@ -628,6 +628,18 @@ To implement Custom Exception Handling and Error Logging in Salesforce to manage
 9. Verified that the method returned 0.
 10. Queried and verified the new Error Log record in the Error Logs tab.
 
+## Problems Faced and Solutions
+
+### 1. Load Test Application Record Not Found
+
+- Used SOQL to find the Load Test Application.
+- Identified APP-0179 (Candidate: Load Test 15, Job: Bulk Test Job).
+- Retrieved and deleted record ID: a02bm00000jiJy7AAE.
+- Used the deleted record ID in StageService.moveAll().
+- Received `ENTITY_IS_DELETED` DML exception.
+- Verified the method returned 0 and created an Error Log record.
+
+
 ## Key Learnings
 
 - Custom Exception Handling
