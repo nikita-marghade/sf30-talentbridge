@@ -607,6 +607,56 @@ To implement Apex Managed Sharing so that each Hiring Manager can access only th
 ### Project Status:
 Day 15 main practical tasks completed successfully.
 
+------------------------------------------------------
+# Day 16 – When Things Go Wrong
+
+**Date:** 28 December 2026
+
+## Objective
+To implement Custom Exception Handling and Error Logging in Salesforce to manage errors and store detailed error information.
+
+## Steps Completed
+
+1. Created Error Log custom object with Auto Number (LOG-{00000}).
+2. Created Source, Severity, and Message fields.
+3. Created the Error Logs custom tab.
+4. Created three Apex classes: ApplicationException, Logger, and StageService.
+5. Tested an invalid stage (Interviewing) using Try-Catch.
+6. Verified the custom exception message in Debug Logs.
+7. Identified and deleted a Load Test Application record (APP-0179) using SOQL.
+8. Tested a failed update using the deleted Application record ID.
+9. Verified that the method returned 0.
+10. Queried and verified the new Error Log record in the Error Logs tab.
+
+## Problems Faced and Solutions
+
+### 1. Load Test Application Record Not Found
+
+- Used SOQL queries to find Application records.
+- Identified APP-0179 with Candidate Load Test 15.
+- Successfully located and deleted the required record.
+
+## Key Learnings
+
+- Custom Exception Handling
+- Try-Catch and DML Exception Handling
+- Error Logging
+- Apex Classes
+- SOQL Queries
+- with sharing and without sharing
+- Salesforce Error Management
+
+## Final Result
+
+- Successfully created the Error Log object and required fields.
+- Implemented and tested all three Apex classes.
+- Verified Custom Exception and Failed Save scenarios.
+- Successfully created and verified an Error Log record.
+- Completed the Bonus Challenge.
+
+### Project Status:
+Day 16 practical tasks and Bonus Challenge completed successfully.
+
 
 
 
