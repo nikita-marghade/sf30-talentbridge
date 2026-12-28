@@ -628,14 +628,6 @@ To implement Custom Exception Handling and Error Logging in Salesforce to manage
 9. Verified that the method returned 0.
 10. Queried and verified the new Error Log record in the Error Logs tab.
 
-## Problems Faced and Solutions
-
-### 1. Load Test Application Record Not Found
-
-- Used SOQL queries to find Application records.
-- Identified APP-0179 with Candidate Load Test 15.
-- Successfully located and deleted the required record.
-
 ## Key Learnings
 
 - Custom Exception Handling
