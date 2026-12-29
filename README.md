@@ -610,7 +610,7 @@ Day 15 main practical tasks completed successfully.
 ------------------------------------------------------
 # Day 16 – When Things Go Wrong
 
-**Date:** 28 December 2026
+Date: 28 December 2026
 
 ## Objective
 To implement Custom Exception Handling and Error Logging in Salesforce to manage errors and store detailed error information.
@@ -660,6 +660,52 @@ To implement Custom Exception Handling and Error Logging in Salesforce to manage
 
 ### Project Status:
 Day 16 practical tasks and Bonus Challenge completed successfully.
+
+---------------------------------------
+# Day 17 – Settings the Client Can Change
+
+**Date:** 29 December 2026
+
+## Objective
+To implement Custom Metadata Types in Salesforce to manage business rules dynamically without changing Apex code.
+
+## Steps Completed
+
+1. Created Custom Metadata Type Recruiting_Setting__mdt.
+2. Created two Number Fields: Max Active Applications and Stale After Days.
+3. Created a Default record with Max Active Applications = 1 and Stale After Days = 14.
+4. Created RecruitingSettings Apex class to retrieve settings using getInstance().
+5. Implemented safe default values if the Custom Metadata record is missing.
+6. Added limitActiveApplications() method to ApplicationTriggerHandler.
+7. Updated ApplicationTrigger to call the new method in the before-insert block.
+8. Created an Admin Consultant Job Opening for Orbit Fintech.
+9. Tested Arjun Reddy's application with the maximum limit set to 1.
+10. Verified that Salesforce blocked the application because he already had one active application.
+11. Changed the Custom Metadata limit from 1 to 2 without modifying Apex code.
+12. Retested Arjun Reddy's application and verified that it was successfully saved.
+
+## Key Learnings
+
+- Custom Metadata Types
+- Dynamic Business Rules
+- Apex getInstance() Method
+- Safe Default Values
+- Aggregate SOQL Queries
+- Apex Trigger Handler
+- Before Insert Trigger
+- Managing Settings Without Code Changes
+
+## Final Result
+
+- Successfully created and configured Custom Metadata Types.
+- Implemented configurable application limits using Apex.
+- Verified that applications were blocked when the limit was 1.
+- Changed the limit to 2 without modifying Apex code.
+- Successfully saved the application after changing the setting.
+- Completed the practical challenge successfully.
+
+### Project Status:
+Day 17 practical tasks completed successfully.
 
 
 
