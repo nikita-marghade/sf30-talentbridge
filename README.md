@@ -727,6 +727,8 @@ To implement Queueable Apex to calculate Candidate Profile Scores asynchronously
 8. Created `CandidateTrigger` on Candidate (after insert).
 9. Used `Trigger.newMap.keySet()` to pass new Candidate IDs to the Queueable Job.
 10. Created a new Candidate and verified automatic Profile Score calculation.
+11.created CandidateScoringJob Apex Class using Developer Console.
+12.Created CandidateTrigger using Developer Console.
 
 ## Testing Results
 
