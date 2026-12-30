@@ -664,7 +664,7 @@ Day 16 practical tasks and Bonus Challenge completed successfully.
 ---------------------------------------
 # Day 17 – Settings the Client Can Change
 
-**Date:** 29 December 2026
+Date: 29 December 2026
 
 ## Objective
 To implement Custom Metadata Types in Salesforce to manage business rules dynamically without changing Apex code.
@@ -706,6 +706,57 @@ To implement Custom Metadata Types in Salesforce to manage business rules dynami
 
 ### Project Status:
 Day 17 practical tasks completed successfully.
+
+-----------------------------------------------
+# Day 18 – Work in the Background
+
+Date: 30 December 2026
+
+## Objective
+To implement Queueable Apex to calculate Candidate Profile Scores asynchronously without slowing down the user.
+
+## Steps Completed
+
+1. Created Profile Score field on Candidate object (Number, 3 digits, 0 decimals).
+2. Created `CandidateScoringJob` class implementing the Queueable interface.
+3. Used SOQL to retrieve Candidate records and their related Applications.
+4. Implemented scoring logic based on Email, Phone, Experience, and Applications.
+5. Executed the Queueable Job manually using `System.enqueueJob()`.
+6. Verified the Job Status as Completed in Apex Jobs.
+7. Verified the calculated Profile Score on Candidate records.
+8. Created `CandidateTrigger` on Candidate (after insert).
+9. Used `Trigger.newMap.keySet()` to pass new Candidate IDs to the Queueable Job.
+10. Created a new Candidate and verified automatic Profile Score calculation.
+
+## Testing Results
+
+- Manually executed the Queueable Job successfully.
+- Verified that the Apex Job completed successfully.
+- Created a Candidate with only Name and Experience.
+- Verified the automatically calculated Profile Score as 25.
+
+## Key Learnings
+
+- Queueable Apex
+- Asynchronous Apex Processing
+- Implementing the Queueable Interface
+- `System.enqueueJob()`
+- QueueableContext
+- Trigger.newMap.keySet()
+- Apex Jobs Monitoring
+- SOQL Relationship Queries
+- Automatic Candidate Scoring
+
+## Final Result
+
+- Successfully implemented Queueable Apex for Candidate Scoring.
+- Executed and monitored the background job.
+- Created an after insert Candidate Trigger.
+- Verified automatic Profile Score calculation.
+- Confirmed that the main Day 18 challenge works successfully.
+
+### Project Status:
+Day 18 main practical tasks completed successfully.
 
 
 
